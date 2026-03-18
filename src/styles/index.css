@@ -26,8 +26,21 @@ body {
   margin: 0;
   display: flex;
   place-items: center;
+  justify-content: center;
+  background-color: #0f172a;
   min-width: 320px;
   min-height: 100vh;
+  
+}
+
+/*thêm*/
+.app {
+  width: 100%;
+  max-width: 480px; /* Ép khung hiển thị về kích thước chuẩn điện thoại */
+  min-height: 100vh;
+  background-color: #1e1e2f; /* Màu nền chính của app */
+  box-shadow: 0 0 20px rgba(0,0,0,0.8); /* Tạo viền bóng đổ 3D nổi bật khung app lên */
+  position: relative;
 }
 
 h1 {

@@ -1,5 +1,5 @@
-import './App.css'
-import VocabApp from './VocabApp'
+import './styles/App.css'
+import VocabApp from './components/VocabApp'
 
 function App() {
 
